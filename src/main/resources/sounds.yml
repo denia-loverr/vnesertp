@@ -1,0 +1,10 @@
+player: entity.villager.no
+usage: entity.villager.no
+world: entity.villager.no
+search: ''
+busy: entity.villager.no
+full: entity.villager.no
+cooldown: entity.villager.no
+failed: entity.villager.no
+cancelled: entity.villager.no
+success: entity.enderman.teleport

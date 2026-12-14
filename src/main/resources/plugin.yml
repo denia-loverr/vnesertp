@@ -1,0 +1,12 @@
+name: vnesertp
+version: '1.0'
+main: vn.rtp.Rtp
+api-version: '26.1'
+folia-supported: true
+commands:
+  rtp:
+    description: Dịch chuyển ngẫu nhiên đến mặt đất an toàn
+permissions:
+  rtp.cooldown.bypass:
+    description: Bỏ qua thời gian chờ giữa các lần RTP
+    default: false

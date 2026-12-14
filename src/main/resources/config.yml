@@ -1,0 +1,16 @@
+world: world
+min-x: -50000
+max-x: 50000
+min-z: -50000
+max-z: 50000
+nether:
+  world: world_nether
+  radius: 6000
+  radius-version: 2
+end:
+  world: world_the_end
+  radius: 50000
+cooldown-seconds: 30
+max-chunks: 16
+max-concurrent-searches: 4
+search-timeout-seconds: 30
